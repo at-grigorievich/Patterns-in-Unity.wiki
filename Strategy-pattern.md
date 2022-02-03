@@ -9,4 +9,4 @@ Press SPACE key to change movement logic
 
 ![](https://github.com/at-grigorievich/Patterns-in-Unity/blob/main/Patterns/Res/Strategy/gif_animation_005.gif)
 
-[CODE](https://github.com/at-grigorievich/Patterns-in-Unity/tree/main/Patterns/Assets/Scripts/Strategy)
+[CODE](https://github.com/at-grigorievich/Patterns-in-Unity/tree/Strategy-Pattern/Patterns)
